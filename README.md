@@ -321,21 +321,13 @@ cricket-big-data-project/
 
 <div align="center">
 
-### Programming Languages
+### Programming Language
 
 <img src="https://skillicons.dev/icons?i=python&theme=light" height="55"/>
 
-### Big Data & Processing
+### Version Control
 
-<img src="https://skillicons.dev/icons?i=azure&theme=light" height="55"/>
-
-### Database & Storage
-
-<img src="https://skillicons.dev/icons?i=mysql,postgres&theme=light" height="55"/>
-
-### Development & Version Control
-
-<img src="https://skillicons.dev/icons?i=github,git,vscode&theme=light" height="55"/>
+<img src="https://skillicons.dev/icons?i=git,github&theme=light" height="55"/>
 
 </div>
 
